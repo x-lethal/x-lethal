@@ -8,8 +8,7 @@
   <h3 align="center">My name is x-lethal</h3>
   <p align="center"></p>
   <p align="center">learning to code</p>
-  <br>
-  <p align="center">Currently making: website</p>
+
 </footer>
 
 
