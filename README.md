@@ -16,13 +16,3 @@
 
 
 
-##
-
-<h3 align="center">
-  Random programming meme
-</h3>
-<br>
-
-<p align="center">
-<img src='https://random-memer.herokuapp.com/' title="Random Meme" alt="Please refresh the page if the meme doesn't show up.">
-</p>
